@@ -14,11 +14,18 @@
 
 ## About me
 
-I build responsive web applications and practical CRM workflows. My work spans React, Node.js, Express, MongoDB and REST APIs, alongside Salesforce administration and development.
+Hi, I'm **Amar Nath**, a developer based in Bangalore, India. I enjoy turning ideas and everyday business needs into clean, responsive digital experiences. I like working across the full stack: building interfaces with React, connecting them to Node.js and Express APIs, and working with data in MongoDB.
 
-- **Current role:** Salesforce Developer / Administrator at ExcelR
-- **Education:** BCA, Christ University — CGPA 8.67
-- **Focus:** Full-stack product development, API integration, responsive UI and business-process automation
+My path also includes Salesforce development and administration. I work with Salesforce CRM, Flow, Apex, SOQL/SOSL and Lightning Web Components (LWC), and enjoy using automation to make business workflows smoother for the people who use them.
+
+I graduated with a **Bachelor of Computer Applications from Christ University (CGPA: 8.67)**. During my internships at Unified Mentor and Remote State, I developed web applications, built reusable UI components, integrated REST APIs and collaborated on practical development work. I'm always learning and looking for ways to make software clearer, more useful and easier to maintain.
+
+### What I enjoy building
+
+- Responsive web applications with thoughtful, user-friendly interfaces
+- Reusable React components and full-stack features
+- REST API integrations and MongoDB-backed applications
+- Salesforce customizations and workflow automation
 
 ## Tech stack
 
@@ -57,7 +64,9 @@ A Salesforce CRM case study covering customer enquiries, sales activities and in
 ---
 
 <p align="center">
-  <strong>Bangalore, India</strong><br />
+  <strong>Thanks for visiting my profile!</strong><br />
+  I appreciate you taking the time to look through my work. Feel free to explore my repositories, visit my portfolio, or connect with me.
+  <br /><br />
   <a href="https://frontend-sigma-seven-x2j8r0h5tb.vercel.app/">Portfolio</a> ·
   <a href="https://linkedin.com/in/amar723">LinkedIn</a> ·
   <a href="mailto:7488amarnath@gmail.com">Email</a>
