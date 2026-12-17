@@ -60,7 +60,7 @@ A Salesforce CRM implementation case study for a renewable-energy business offer
 
 The portfolio case study also includes screenshots of the Salesforce Home Dashboard, Lead Management, Lead Record Details and Opportunity Management.
 
-[Open the Projects section in my portfolio](https://frontend-sigma-seven-x2j8r0h5tb.vercel.app/?section=projects) · [Visit the live website](https://amarilios-grid.vercel.app/)
+[Explore the full case study](https://frontend-sigma-seven-x2j8r0h5tb.vercel.app/projects/amarilios-grid-solution) · [Visit the live website](https://amarilios-grid.vercel.app/)
 ## Experience
 
 - Salesforce Developer / Administrator — ExcelR
