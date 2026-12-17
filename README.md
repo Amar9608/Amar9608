@@ -52,9 +52,15 @@ A responsive weather app with location search and live conditions.
 [View source](https://github.com/Amar9608/WeatherApp) · [Live demo](https://weather-app-n8l3.vercel.app/)
 
 ### Amarílios Grid Solution
-A Salesforce CRM case study covering customer enquiries, sales activities and installation workflows.  
-[Explore the case study](https://frontend-sigma-seven-x2j8r0h5tb.vercel.app/projects/amarilios-grid-solution)
+A Salesforce CRM implementation case study for a renewable-energy business offering solar installation, smart-grid solutions and power distribution. The solution brings customer enquiries, leads, sales activities, opportunities and installation workflows together in one place.
 
+**Workflow:** Customer enquiry → Salesforce lead creation and assignment → qualification and follow-ups → site assessment → quotation → opportunity conversion → contract and payment → installation → inspection and commissioning → warranty and support.
+
+**Technologies:** `Salesforce CRM` `Apex` `LWC` `Salesforce Flow` `React` `REST API`
+
+The portfolio case study also includes screenshots of the Salesforce Home Dashboard, Lead Management, Lead Record Details and Opportunity Management.
+
+[Explore the full case study](https://frontend-sigma-seven-x2j8r0h5tb.vercel.app/projects/amarilios-grid-solution) · [Visit the live website](https://amarilios-grid.vercel.app/)
 ## Experience
 
 - Salesforce Developer / Administrator — ExcelR
